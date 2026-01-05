@@ -1,0 +1,2 @@
+We are hiring a Data Scientist with experience in Python, NLP and machine learning.
+Candidates should be comfortable with data analysis and SQL.

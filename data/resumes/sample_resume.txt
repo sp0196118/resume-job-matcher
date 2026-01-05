@@ -1,0 +1,2 @@
+Data scientist skilled in Python, NLP, machine learning and data analysis.
+Experience with pandas, scikit-learn, and SQL.
